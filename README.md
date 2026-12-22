@@ -13,7 +13,6 @@ It keeps one integer variable and a program counter. `OP1` and `OP3` are absolut
 | File | Contents |
 |---|---|
 | [baseline-lost-interpreter-aicc-round-5.ipynb](baseline-lost-interpreter-aicc-round-5.ipynb) | The interpreter, its check and the submission |
-| [train.csv](train.csv), [test.csv](test.csv) | Competition data |
 | [submission.csv](submission.csv) | Generated predictions |
 | [kernel-metadata.json](kernel-metadata.json) | Kaggle kernel settings |
 
@@ -24,4 +23,8 @@ pip install numpy pandas jupyter
 jupyter notebook baseline-lost-interpreter-aicc-round-5.ipynb
 ```
 
-Run all cells with `train.csv` and `test.csv` next to the notebook. It checks the interpreter on `train.csv` and writes `submission.csv`.
+First download `train.csv` and `test.csv` from the [competition page](https://www.kaggle.com/competitions/lost-interpreter-aicc-round-5/data) and put them next to the notebook, then run all cells. It checks the interpreter on `train.csv` and writes `submission.csv`.
+
+## Licence
+
+Our own code is under the [MIT licence](LICENSE). The competition data belongs to its owners and is not included.
